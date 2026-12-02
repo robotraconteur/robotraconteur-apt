@@ -4,33 +4,33 @@ Hash: SHA512
 Origin: robotraconteur.github.io/robotraconteur-apt/raspbian
 Label: robotraconteur.github.io/robotraconteur-apt/raspbian
 Codename: bookworm
-Date: Thu, 26 Nov 2026 02:36:04 UTC
+Date: Wed, 02 Dec 2026 18:49:32 UTC
 Architectures: armhf
 Components: main
 Description: Robot Raconteur project apt repository for raspbian
 MD5Sum:
- 25d7341eb2061f7284ba04ed72bf4fe2 7279 main/binary-armhf/Packages
- eb1eef48081348f63dfcd5f94c60e77b 1943 main/binary-armhf/Packages.gz
+ 5879285acbaf1d7eea63c89cf47005bc 7279 main/binary-armhf/Packages
+ d95bf0cf5eb0fc5c820b74fccc05a3df 1943 main/binary-armhf/Packages.gz
  66bdb184b7ebe1d5ad3bf521f7befe98 222 main/binary-armhf/Release
 SHA1:
- 4854921f8831472bc92dacd0710b028e9418942f 7279 main/binary-armhf/Packages
- abba30be37842ce751e905f6fd27bf61e92b566c 1943 main/binary-armhf/Packages.gz
+ 6ccc3c012d7a6bec0b6a0c9713e0c9677c435d71 7279 main/binary-armhf/Packages
+ 96db7c57f2df786c134442defd07e1177c3115b8 1943 main/binary-armhf/Packages.gz
  eeef757a7f50ec1f36061b214ad3384b67411ff4 222 main/binary-armhf/Release
 SHA256:
- fd628465c06b7e793d7e4535018c5839aec4965c901479f960ee74f0e2921d93 7279 main/binary-armhf/Packages
- 7715f0465f8cb6038a1fd7b0baf52033dbdc3fd3cc09af2f6e3d8cd310f04371 1943 main/binary-armhf/Packages.gz
+ bf448b08b91e3d27d4a964e05df3d416ff01f2bf56a0fb58e1e7ca342cdc4415 7279 main/binary-armhf/Packages
+ a657b4ad07589948951794a4a0ccfef3ab4b20273de8318f4ba169eecc9ddf65 1943 main/binary-armhf/Packages.gz
  9e76cc4ccd359ff82484c2bbc606946954e16857932624d2ebed20d815673afe 222 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsHmxUACgkQC4k8f4UR
-EWCrCQv+Px+u94jV+QO8xDLoIJCRInAJ79CiMkZ5OfnXmLa7hu3W/HDL7I/CS+El
-Q+jCIf86AAuQYztAvhkAMWRu3lBjy8O1CzScwsqsKh7tutYosP2kYuITbbFn+Ipf
-oReHKZOUR56OeHSYMcrGVZ5EViDBWa33T+W6srPAP6OK99DzVJgxKXJ8pzVOObm6
-BL50RWOrgUK/jXg9/hN/s9wBEM/xnBDOgAzYJVEc+2MhJe+z1g7bWwptCPM1BlTy
-R7rjSV+7snLNXANA1ON2oKRa/We5SeswIf/mvbV9+GzcUIzxZYEAlPIz2jy2kXmB
-ExThDEGAUmF3Ccd8svFqZJEdMVJn93CmuikOC7Uiiyi5GcJfyKX8ZjjAQpyS8h/t
-5KbV1MXeFyDdp8rAgJ89MR2m/1FTl07CmiZ7pAdlLw9eGpvR/1xB13c2MvLwmKuO
-jhnaBJg4vaw2c9MSN0yBgYKN8eka/1RN4cm/JhNk454B0PcLhL6Jk42wKQp0AqpE
-nsqDPMRi
-=xOaV
+iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsQaD0ACgkQC4k8f4UR
+EWAmjgv8Cw+VK9l6aZ2bGeGJrUHocU4nfWbRDTZnKA453Rjl0Hqtkns4hFn9Bagk
+dWq4p6pO7nHitVhXcrGllBj1f90wqEkrykDECnY0OAKBDdpgpt4O1OVv9ye9LfB7
+RY+uVgazthWAp7fApl3zXsxDbfIqtBq5na6Vpe0guYPh7pfi3jortk2EFwtXWHAA
+k83wSLt8lK0+zSgt2lvrOXTLoAALK5if+2M95f41y4G9lHptNNnhAWKQg0w2aGeV
+BwjzkRc67eLJ/Bt6iiYpPV84CvTqMFzKsNz8CLGAgMHoXRJaS/CKUOEWphVhu8l5
+b3sdRq1UJKxDKaR/oA5Zb+vNBd5FOcsUpcxUw2+st3PK8GQIl3K70YbojX/CJgU4
+FTJM2ySVBXRSmDUcKTry/2TkVge6uMV1wJAZ0vlzZm8RpaalPFTQJY9vodP8Sb82
+ojoESmJ8VGEXA6vpv7kiaAnK9g589UmbbA6O9AiECMMyi1g68PD9OBxI4/ZHj+iQ
+7s1mcPHe
+=m5d3
 -----END PGP SIGNATURE-----

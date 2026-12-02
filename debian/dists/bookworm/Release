@@ -1,37 +1,37 @@
 Origin: robotraconteur.github.io/robotraconteur-apt/debian
 Label: robotraconteur.github.io/robotraconteur-apt/debian
 Codename: bookworm
-Date: Thu, 26 Nov 2026 02:36:02 UTC
+Date: Wed, 02 Dec 2026 18:49:28 UTC
 Architectures: amd64 armhf arm64
 Components: main
 Description: Robot Raconteur project apt repository
 MD5Sum:
- 3b02686a9af0e177997867b15aa8bcc8 7259 main/binary-amd64/Packages
- 9e3d300b60a52b6156f5b1d58ccb6d41 1948 main/binary-amd64/Packages.gz
+ 5403fc7967cfef5c40a84be547c44f2b 7259 main/binary-amd64/Packages
+ c871c7fb472720dd6e50f44e584bc992 1946 main/binary-amd64/Packages.gz
  ceec93e29a34f15094093046044ce4ee 205 main/binary-amd64/Release
- 9538ce2fd6496006d47a786e6d6c6270 7257 main/binary-armhf/Packages
- 60118b9ea41d4a1802a904f73c2aa8c2 1942 main/binary-armhf/Packages.gz
+ d1e35d98043e8539cbf7038d3db10a7b 7257 main/binary-armhf/Packages
+ 0924db1c6eaa58aec4d3ef31981687d0 1946 main/binary-armhf/Packages.gz
  a61a96b80b61986d1ead53cfb59bc19b 205 main/binary-armhf/Release
- 8d9382c7b70bd6012694cfac12662551 7259 main/binary-arm64/Packages
- efc33a4384e5af8617d69e200efd518e 1935 main/binary-arm64/Packages.gz
+ 642a1ea08b1fc2fcf6dccfebf03eb150 7259 main/binary-arm64/Packages
+ 75169e8a4e240f94365722f2cce7dc67 1945 main/binary-arm64/Packages.gz
  a2f3d86ae180f4e96ee2c257c422ba4d 205 main/binary-arm64/Release
 SHA1:
- 624831af527f22592bf86f35fed5a210ad177754 7259 main/binary-amd64/Packages
- ef5f439835d47fc588bf78b112bc60aa33f3493b 1948 main/binary-amd64/Packages.gz
+ ab48a32b1a728fee0a9376e4a0c1308af774308e 7259 main/binary-amd64/Packages
+ 91d5a3b92af48e9b598eeed94725f371be5b4e99 1946 main/binary-amd64/Packages.gz
  1681481a45d28945db663f81882aadd907f8dd20 205 main/binary-amd64/Release
- 504764af4f4d08c2d15f9a5eeec043e8e4b395db 7257 main/binary-armhf/Packages
- 8f2e88a901a78027df62c20c4476b9fd09bdae2c 1942 main/binary-armhf/Packages.gz
+ cf0970b38ae7e51f88ee16ca31b2157496944186 7257 main/binary-armhf/Packages
+ 274d35ece9007b611ff7b7c8a2283ace93630a4b 1946 main/binary-armhf/Packages.gz
  7fc738b6392d3e5350c2113a73f969f3c0aae495 205 main/binary-armhf/Release
- 0e5d5054004719e01da4235e74c0eb26b9fa3a95 7259 main/binary-arm64/Packages
- 92cc84f0845b7ddcc7e544a94b1f4f6499738302 1935 main/binary-arm64/Packages.gz
+ 9d4fd73649f4d08c5915d596924902d5b30d80c9 7259 main/binary-arm64/Packages
+ c5ab804f37b58a219a9e34b1d53afa6e917103a4 1945 main/binary-arm64/Packages.gz
  df6b53b24221c3416cdc7ee5bb96f55d8892e7f2 205 main/binary-arm64/Release
 SHA256:
- aa1503c34824407e7ced1aff706ee9f76ca8cdeea780e7b45aee30c964af89f8 7259 main/binary-amd64/Packages
- e238f59b5715910745abadeda61e80a997e5160dd7deba7d577e45fa5c6f49e2 1948 main/binary-amd64/Packages.gz
+ 59311f1c8748a558182bfc87e2e92254a200e9dfd3f14a9da7a863f8d3696f31 7259 main/binary-amd64/Packages
+ c4adb88f58a4ff2f2e5e63c6af7d3eb03c6a560c019804cc847cc83fb997ff4b 1946 main/binary-amd64/Packages.gz
  a4286d9ea62e6d8a3ec8827d7c37812f8ff78ded1b20fb3835bdffba7a6ccd19 205 main/binary-amd64/Release
- 054abadae39e071941d6e3481fddee0a8ce76e34dc774ad45144eb064c57daf1 7257 main/binary-armhf/Packages
- 907a0362debfd597123a89b60a85b8096a1ccd43d7565959b9fde906a1bd8b02 1942 main/binary-armhf/Packages.gz
+ 458f5d2741c111414ee6098a140ba9aaad1a6b12f78a6b10314409fd251eb725 7257 main/binary-armhf/Packages
+ a1361e8a8b0f5a7ece582e5a0d69f6ad0d3091bfb7a52b546bda5d84408269a8 1946 main/binary-armhf/Packages.gz
  df4a5e07adb2227b7b9e2dc550d2970513208abf8a171db5c1ec600134a25e44 205 main/binary-armhf/Release
- 2e5046f312e9268784449afd764a76625e30fc9823e38e20387bb8595285a5d4 7259 main/binary-arm64/Packages
- 22a4e1de41ff3b7837c1dfc6f8ceef9c73c603361b0427ea2fde5dc9c38e937e 1935 main/binary-arm64/Packages.gz
+ 768f0e21a1fb48a89e0e6c47c3bc94dff7f1d39639f4bdff5857cf6e6a637410 7259 main/binary-arm64/Packages
+ b61e6a5761eb0a43da143a60ea656351722ce7630ece271bb2136e720a0484a9 1945 main/binary-arm64/Packages.gz
  78e9cba17d23579cd3082dec74fb900e7d0409fc29253521a69cb0320627cfe1 205 main/binary-arm64/Release
