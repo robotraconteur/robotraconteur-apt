@@ -1,37 +1,37 @@
 Origin: robotraconteur.github.io/robotraconteur-apt/debian
 Label: robotraconteur.github.io/robotraconteur-apt/debian
 Codename: trixie
-Date: Wed, 02 Dec 2026 18:49:20 UTC
+Date: Fri, 04 Dec 2026 22:43:12 UTC
 Architectures: amd64 armhf arm64
 Components: main
 Description: Robot Raconteur project apt repository
 MD5Sum:
- 91fee984aec7608653104d209a557d70 6504 main/binary-amd64/Packages
- 1fe3fe8304603524b78839c10bf118dc 1749 main/binary-amd64/Packages.gz
+ 41b43b23d2fb3bb1452b74c9415c2e2a 6515 main/binary-amd64/Packages
+ 585e52960aecc8a694bebefbb1dbc9ec 1759 main/binary-amd64/Packages.gz
  ceec93e29a34f15094093046044ce4ee 205 main/binary-amd64/Release
- 62f633fe10ba7529b92a94aa2522051d 6503 main/binary-armhf/Packages
- e282f01d6a47547866d75edc41e0657d 1755 main/binary-armhf/Packages.gz
+ 36c925483c4fd6fac579176d88da3030 6514 main/binary-armhf/Packages
+ 9ba999067031d36d3877ce517daa6599 1756 main/binary-armhf/Packages.gz
  a61a96b80b61986d1ead53cfb59bc19b 205 main/binary-armhf/Release
- 4f6a2a40551fe6d09c3da97a89073c9c 6504 main/binary-arm64/Packages
- 2cdacb225eda888cf54ba6d46065c2c0 1752 main/binary-arm64/Packages.gz
+ ae503cf52a4eaf08462c71680df78524 6515 main/binary-arm64/Packages
+ b0b4eb410ad3e37d6c2b48ac1a449920 1753 main/binary-arm64/Packages.gz
  a2f3d86ae180f4e96ee2c257c422ba4d 205 main/binary-arm64/Release
 SHA1:
- 1bbd3f106f40894035aebcf32a030c167ca27c01 6504 main/binary-amd64/Packages
- 17ff5052ae01e2152d261f93530bfb3cff83979f 1749 main/binary-amd64/Packages.gz
+ 9ca9b13c7c9435394341a1d8842ad91a947e71e6 6515 main/binary-amd64/Packages
+ 37823f0265402e65cc426f6483eda02fd706ed4e 1759 main/binary-amd64/Packages.gz
  1681481a45d28945db663f81882aadd907f8dd20 205 main/binary-amd64/Release
- d209e3c9f1a904c04f73f15ba8ff48a035124cf5 6503 main/binary-armhf/Packages
- 5e57776f7cf1c813a462fc8417deeaf8b3b546bf 1755 main/binary-armhf/Packages.gz
+ 4857884c496e6caa3de5ba60c44f7fc99f832073 6514 main/binary-armhf/Packages
+ ed9dd5c7a33a8504ad07edb9b977592d0fbdba8d 1756 main/binary-armhf/Packages.gz
  7fc738b6392d3e5350c2113a73f969f3c0aae495 205 main/binary-armhf/Release
- 10629148af7d0fd304f2e8eaa5f9ab5c35466f43 6504 main/binary-arm64/Packages
- cdf08e167eccb20a678c168b483b2216c02b56b1 1752 main/binary-arm64/Packages.gz
+ 0196c3b9e99e9f1b56fef92b481037485cedd537 6515 main/binary-arm64/Packages
+ 026c9728284c5856ed18caba35304b761a8e6e27 1753 main/binary-arm64/Packages.gz
  df6b53b24221c3416cdc7ee5bb96f55d8892e7f2 205 main/binary-arm64/Release
 SHA256:
- 31cebb3abc2412d590141693b34c2ff9f0ae93edae99d2bd76783c5dca5f78bc 6504 main/binary-amd64/Packages
- 5707117c82088c8c954137bcc726886e928cb97f2e9b1978a3631a601696471a 1749 main/binary-amd64/Packages.gz
+ c3e5593600020448207b51b8d590db4fc3461f8fbf6abce326226b46430b6b37 6515 main/binary-amd64/Packages
+ 1052e40a72d207ef9e08d650f86c9179e3a3c3e10c57e340677679185d3470c2 1759 main/binary-amd64/Packages.gz
  a4286d9ea62e6d8a3ec8827d7c37812f8ff78ded1b20fb3835bdffba7a6ccd19 205 main/binary-amd64/Release
- 06aa16e7ca32c3c2acb08ca1c914295ac150c16e30266dba1dd0998c2e804e4e 6503 main/binary-armhf/Packages
- 920ad8cbc7d9bff19e14e52cce570c349ec492b7c1ba69861677b36f9f0c509d 1755 main/binary-armhf/Packages.gz
+ 27aaa049ada43ae1777678c9a23a7ae0e0256879c1ad6dccacdb703edd63014e 6514 main/binary-armhf/Packages
+ 07f646185231eb5558f6f253a687c6716b2e4e2179741943bc68b14b43dc8f48 1756 main/binary-armhf/Packages.gz
  df4a5e07adb2227b7b9e2dc550d2970513208abf8a171db5c1ec600134a25e44 205 main/binary-armhf/Release
- 0465ba458ca9d16492480f33802a0415b2455645617d27097b907bbc3c6d7481 6504 main/binary-arm64/Packages
- f078035471980d298d2fbe22c015a6e018cd4c6fff606ea5071340011501314e 1752 main/binary-arm64/Packages.gz
+ 99b428bb9e73fda3213cf02607621ab22f1eb8da43e9c1b1ed549a110b19df61 6515 main/binary-arm64/Packages
+ 4f796962b3651907c4f7242885bd4f6ce95c0b076c99a1d38006c8043340ece7 1753 main/binary-arm64/Packages.gz
  78e9cba17d23579cd3082dec74fb900e7d0409fc29253521a69cb0320627cfe1 205 main/binary-arm64/Release

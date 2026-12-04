@@ -4,51 +4,51 @@ Hash: SHA512
 Origin: robotraconteur.github.io/robotraconteur-apt/debian
 Label: robotraconteur.github.io/robotraconteur-apt/debian
 Codename: bookworm
-Date: Wed, 02 Dec 2026 18:49:28 UTC
+Date: Fri, 04 Dec 2026 22:43:15 UTC
 Architectures: amd64 armhf arm64
 Components: main
 Description: Robot Raconteur project apt repository
 MD5Sum:
- 5403fc7967cfef5c40a84be547c44f2b 7259 main/binary-amd64/Packages
- c871c7fb472720dd6e50f44e584bc992 1946 main/binary-amd64/Packages.gz
+ 1de80c0fbbf7a5b3ce4e541942f20af5 7270 main/binary-amd64/Packages
+ 7f2015c29f3fda4df0595c0f4e03d9b9 1945 main/binary-amd64/Packages.gz
  ceec93e29a34f15094093046044ce4ee 205 main/binary-amd64/Release
- d1e35d98043e8539cbf7038d3db10a7b 7257 main/binary-armhf/Packages
- 0924db1c6eaa58aec4d3ef31981687d0 1946 main/binary-armhf/Packages.gz
+ 041ad3dbf8897f92a9659afd7af60e3d 7268 main/binary-armhf/Packages
+ 3e829a809744475630c69ea41bd93699 1942 main/binary-armhf/Packages.gz
  a61a96b80b61986d1ead53cfb59bc19b 205 main/binary-armhf/Release
- 642a1ea08b1fc2fcf6dccfebf03eb150 7259 main/binary-arm64/Packages
- 75169e8a4e240f94365722f2cce7dc67 1945 main/binary-arm64/Packages.gz
+ 91efe7cf9359f6fa90657e8e662db62f 7270 main/binary-arm64/Packages
+ bb487296996f88db9a6af779cd832f17 1943 main/binary-arm64/Packages.gz
  a2f3d86ae180f4e96ee2c257c422ba4d 205 main/binary-arm64/Release
 SHA1:
- ab48a32b1a728fee0a9376e4a0c1308af774308e 7259 main/binary-amd64/Packages
- 91d5a3b92af48e9b598eeed94725f371be5b4e99 1946 main/binary-amd64/Packages.gz
+ c5dbe5b71047585e372c2855e8590504d803058d 7270 main/binary-amd64/Packages
+ c202cb12e4d817bb3300d0fff999a6e7863d3762 1945 main/binary-amd64/Packages.gz
  1681481a45d28945db663f81882aadd907f8dd20 205 main/binary-amd64/Release
- cf0970b38ae7e51f88ee16ca31b2157496944186 7257 main/binary-armhf/Packages
- 274d35ece9007b611ff7b7c8a2283ace93630a4b 1946 main/binary-armhf/Packages.gz
+ 6a9a03ce0172af79c63d4eed71404f3fa3f65f49 7268 main/binary-armhf/Packages
+ 2b640caa7a0b374e35ed3b22eaee700c7b5ac0b0 1942 main/binary-armhf/Packages.gz
  7fc738b6392d3e5350c2113a73f969f3c0aae495 205 main/binary-armhf/Release
- 9d4fd73649f4d08c5915d596924902d5b30d80c9 7259 main/binary-arm64/Packages
- c5ab804f37b58a219a9e34b1d53afa6e917103a4 1945 main/binary-arm64/Packages.gz
+ fa39cb85138d4883b6cd8e8ba2a51801a0a86a8f 7270 main/binary-arm64/Packages
+ e67e3f88121c66588189ff27984eafdef720a0e7 1943 main/binary-arm64/Packages.gz
  df6b53b24221c3416cdc7ee5bb96f55d8892e7f2 205 main/binary-arm64/Release
 SHA256:
- 59311f1c8748a558182bfc87e2e92254a200e9dfd3f14a9da7a863f8d3696f31 7259 main/binary-amd64/Packages
- c4adb88f58a4ff2f2e5e63c6af7d3eb03c6a560c019804cc847cc83fb997ff4b 1946 main/binary-amd64/Packages.gz
+ 8eebba889ebd574cf7d74cdb5b0dc7dee59bc712783a7662a4d0d22dff922e51 7270 main/binary-amd64/Packages
+ 0bef2e8f54dd7cf2439485b1a286d9ab411c87ff8da0da816dec3ec154c4c5f4 1945 main/binary-amd64/Packages.gz
  a4286d9ea62e6d8a3ec8827d7c37812f8ff78ded1b20fb3835bdffba7a6ccd19 205 main/binary-amd64/Release
- 458f5d2741c111414ee6098a140ba9aaad1a6b12f78a6b10314409fd251eb725 7257 main/binary-armhf/Packages
- a1361e8a8b0f5a7ece582e5a0d69f6ad0d3091bfb7a52b546bda5d84408269a8 1946 main/binary-armhf/Packages.gz
+ d031cd3a8ccbf9087b751663d487a84d46ab758b46ec8dab92c21e12f33f62af 7268 main/binary-armhf/Packages
+ 624d81e25b1496cb16771ad74587028aa187f243f63bf5cf19e619952afc06ca 1942 main/binary-armhf/Packages.gz
  df4a5e07adb2227b7b9e2dc550d2970513208abf8a171db5c1ec600134a25e44 205 main/binary-armhf/Release
- 768f0e21a1fb48a89e0e6c47c3bc94dff7f1d39639f4bdff5857cf6e6a637410 7259 main/binary-arm64/Packages
- b61e6a5761eb0a43da143a60ea656351722ce7630ece271bb2136e720a0484a9 1945 main/binary-arm64/Packages.gz
+ 6fdaca45773dbde4c859facc2dc0a7f89056a616f57f80a70843c5b4c12f05b3 7270 main/binary-arm64/Packages
+ 1af6250cfcb3a98e40d4bdc700fc776a7b884673cf1eac2456e26318c5da5bc7 1943 main/binary-arm64/Packages.gz
  78e9cba17d23579cd3082dec74fb900e7d0409fc29253521a69cb0320627cfe1 205 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsQaDgACgkQC4k8f4UR
-EWCyDwv+LVon/Jty61kybGBTEvh9WLMIIzZwQ4HdFDY3fEbnlMwJjPJVGADY3L63
-LLy1VMPLz194u2nXxi0Y5SHSuE+lQHKJ++PGtSK1X0l/17NwutCWUW38LzgUJHAS
-xMM/y+giyPAyv9FTL5HSjUXb6D4xreCyRoxj8ftdlmnMi0bCRb7s7zas4wuVjmgE
-9EEf2uy2HsUqzqPi+Ym5zSdtVZIFmJCHsumeGbIt9zQnfdMm9/VGCTr7QG/ZpD8c
-SS9kIPK8SWQC91yVeSKERLE0GJNGBuwUM5wPUccwblz4TBiTqbnOJ4NR8qftEwXk
-RVp086PLpuSKiizWIPf2W9RPP8kSAGNJw1kyyHf0En0MzTJM/JOhAw1V4N9tEh/Y
-104qI2hngURj57hUFe67sJxDJFpi5PjPEk3zONWy+bAgaWnOmehmvij8fEDjQdlj
-J/tkI8TTfAmIiniUdcxeTVW43sVrDisfdlRWXBMmzBlwlyDqaUApD76QPBE6FS+1
-NqoaDOXh
-=ZkP2
+iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsTQgQACgkQC4k8f4UR
+EWAFLgv7BlHK6X9HVNyR2s2rvCvrpVeHVbZB6pctDlQQF9LCTohasScPVcxlM57P
+l95vX+zgFHdZL2DvfwRd+jHeODsfLQavM3K8xvsMyetQd2krPjTb0cNS01mN/4b4
+vx1eiCGTtXQ8bKFUfW4bqbNxqX08cPLDiifxM/gkvWeaDopX0WBGqARSyM8oc+8a
+fx51ZyRgtU20RtXCN1etWTSes2EuzZRVnU/a9qO+RF/eoJv0I0GMxQQhHj5mYEo/
+A9hNc5Mg9UAY/hy53Hgt9CAHZKeOHQms0Rbs7rzOz6Qs22VQb3vqRnI4CDR2DNYu
+Hz3eOeiyuhsM9ZnbhYGXJUEpwwMauBzB3GPYvhb0AK1lyaf314xFOBhQaIRXRh2M
+5rtrrM2k/Nzf0YxNabaMswbBQtuQ+Mz+OyQvtASKehYEzmuf6AXLI3O0j5wHvmtT
+rF+IAM062srU7lJj1aBVvlKcfVB9IjjYYDqcRF2qIIsx3XPNcunoRJ+ZxcVsg/36
+mU/TqzPU
+=tsfo
 -----END PGP SIGNATURE-----
