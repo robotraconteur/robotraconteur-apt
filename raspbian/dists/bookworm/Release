@@ -1,19 +1,19 @@
 Origin: robotraconteur.github.io/robotraconteur-apt/raspbian
 Label: robotraconteur.github.io/robotraconteur-apt/raspbian
 Codename: bookworm
-Date: Wed, 02 Dec 2026 18:49:32 UTC
+Date: Fri, 04 Dec 2026 22:43:18 UTC
 Architectures: armhf
 Components: main
 Description: Robot Raconteur project apt repository for raspbian
 MD5Sum:
- 5879285acbaf1d7eea63c89cf47005bc 7279 main/binary-armhf/Packages
- d95bf0cf5eb0fc5c820b74fccc05a3df 1943 main/binary-armhf/Packages.gz
+ 16e99cbbaa85ddacb59aa7973a8ae4bc 7290 main/binary-armhf/Packages
+ fc651179e9de5deb5dc0183d5ad12383 1944 main/binary-armhf/Packages.gz
  66bdb184b7ebe1d5ad3bf521f7befe98 222 main/binary-armhf/Release
 SHA1:
- 6ccc3c012d7a6bec0b6a0c9713e0c9677c435d71 7279 main/binary-armhf/Packages
- 96db7c57f2df786c134442defd07e1177c3115b8 1943 main/binary-armhf/Packages.gz
+ 0d300bcbdb25b28eb049c566c2db68b61c500595 7290 main/binary-armhf/Packages
+ 747a752896129aef3a05aff27edfbdd2c7c5e1f0 1944 main/binary-armhf/Packages.gz
  eeef757a7f50ec1f36061b214ad3384b67411ff4 222 main/binary-armhf/Release
 SHA256:
- bf448b08b91e3d27d4a964e05df3d416ff01f2bf56a0fb58e1e7ca342cdc4415 7279 main/binary-armhf/Packages
- a657b4ad07589948951794a4a0ccfef3ab4b20273de8318f4ba169eecc9ddf65 1943 main/binary-armhf/Packages.gz
+ 78e07f774788e750e76e8aa97b01f73cb98f75e8199883a4e39fa558c6d877e2 7290 main/binary-armhf/Packages
+ c7d91edd941df4730a69c772d73acc7195f07e022e8b709ed62321c97ef3d955 1944 main/binary-armhf/Packages.gz
  9e76cc4ccd359ff82484c2bbc606946954e16857932624d2ebed20d815673afe 222 main/binary-armhf/Release

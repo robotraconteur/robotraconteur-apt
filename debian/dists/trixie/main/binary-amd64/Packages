@@ -1,38 +1,38 @@
 Package: librobotraconteur-companion-dev
 Source: robotraconteur-companion
-Version: 0.4.4-1~trixie
+Version: 0.4.4-2~trixie
 Architecture: amd64
 Maintainer: John Wason <wason@wasontech.com>
 Installed-Size: 1614
-Depends: librobotraconteur-companion0.4, librobotraconteur-dev, libboost-all-dev (>= 1.58.0), libyaml-cpp-dev, libeigen3-dev, libopencv-dev
+Depends: librobotraconteur-companion0.4, librobotraconteur-dev (>= 1.3.2), libboost-all-dev (>= 1.58.0), libyaml-cpp-dev, libeigen3-dev, libopencv-dev
 Homepage: https://github.com/robotraconteur/robotraconteur_companion
 Priority: optional
 Section: contrib/libdevel
-Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion-dev_0.4.4-1~trixie_amd64.deb
-Size: 81672
-SHA256: 9dc7da49264a490918b48d0251cea9deec6c550c68cda7bd6a5e57872cf38228
-SHA1: 8c14e3fd9e230f2a5bfd032a0e6b4be762da1ebb
-MD5sum: 28eb43002422d510b481d3ac19ac3d58
+Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion-dev_0.4.4-2~trixie_amd64.deb
+Size: 81732
+SHA256: 0bcb269d71e6c423ddf9abd94f3225040fb1971b9432623b94e88cc662dc550b
+SHA1: 7bbd8701f0c7487ec78e0468cb411cc441a6c07d
+MD5sum: 43015a6fded689d582241abc72c24718
 Description: Companion C++ library for Robot Raconteur
  .
  This package provides development files of robotraconteur-companion.
 
 Package: librobotraconteur-companion0.4
 Source: robotraconteur-companion
-Version: 0.4.4-1~trixie
+Version: 0.4.4-2~trixie
 Architecture: amd64
 Maintainer: John Wason <wason@wasontech.com>
-Installed-Size: 24755
-Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), librobotraconteurcore1 (>= 1.3.0), libstdc++6 (>= 14), libyaml-cpp0.8 (>= 0.8.0+dfsg-7)
+Installed-Size: 24767
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), librobotraconteurcore1 (>= 1.3.2), libstdc++6 (>= 14), libyaml-cpp0.8 (>= 0.8.0+dfsg-7)
 Multi-Arch: same
 Homepage: https://github.com/robotraconteur/robotraconteur_companion
 Priority: optional
 Section: contrib/libs
-Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion0.4_0.4.4-1~trixie_amd64.deb
-Size: 3172684
-SHA256: 5e546ed78032449e10d7918245522bc9c83186b6f90bee57b086c967cbcef02b
-SHA1: 66dedb1862f876917132f8ed2fcaabc8e9c01603
-MD5sum: 2112f642e94bcf04e9725a7cbc807a4a
+Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion0.4_0.4.4-2~trixie_amd64.deb
+Size: 3177356
+SHA256: 812f5d2f0e6e15d548b84d75c34deff9d9a46117eb729c65f7ac17e4c9afa12d
+SHA1: 9d6f755950ea0bf9af4a460d4e25f0145640cc35
+MD5sum: 494ef36d25def333c94ab179545819dd
 Description: Companion C++ library for Robot Raconteur
  .
  This package provides run-time library of robotraconteur-companion.

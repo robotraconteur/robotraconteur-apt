@@ -16,39 +16,39 @@ Description: Drekar Launch Process C++ library
 
 Package: librobotraconteur-companion-dev
 Source: robotraconteur-companion
-Version: 0.4.4-1~bookworm
+Version: 0.4.4-2~bookworm
 Architecture: armhf
 Maintainer: John Wason <wason@wasontech.com>
 Installed-Size: 1614
-Depends: librobotraconteur-companion0.4, librobotraconteur-dev, libboost-all-dev (>= 1.58.0), libyaml-cpp-dev, libeigen3-dev, libopencv-dev
+Depends: librobotraconteur-companion0.4, librobotraconteur-dev (>= 1.3.2), libboost-all-dev (>= 1.58.0), libyaml-cpp-dev, libeigen3-dev, libopencv-dev
 Homepage: https://github.com/robotraconteur/robotraconteur_companion
 Priority: optional
 Section: contrib/libdevel
-Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion-dev_0.4.4-1~bookworm_armhf.deb
-Size: 81880
-SHA256: 148a80286e47bcb0d8fffb6267e0db13532350ca06b785efa735345c77613da3
-SHA1: b27819b3b54276bee0a52a0fff9560b1697d7e2a
-MD5sum: 3a8264d157baf3bdee4dbe7c70e8e8f2
+Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion-dev_0.4.4-2~bookworm_armhf.deb
+Size: 81932
+SHA256: 96a05a4d68e32ee228055fd46ed61dfa8f6f2d8565f07f9b48e429ab82e08808
+SHA1: a8272698708ee48d2b5edc63f9952760e515ba00
+MD5sum: 48b0bb3412d1c728733c5d3b4321e779
 Description: Companion C++ library for Robot Raconteur
  .
  This package provides development files of robotraconteur-companion.
 
 Package: librobotraconteur-companion0.4
 Source: robotraconteur-companion
-Version: 0.4.4-1~bookworm
+Version: 0.4.4-2~bookworm
 Architecture: armhf
 Maintainer: John Wason <wason@wasontech.com>
-Installed-Size: 21094
-Depends: libboost-regex1.74.0-icu72, libc6 (>= 2.34), libgcc-s1 (>= 3.5), librobotraconteurcore1 (>= 1.3.0), libstdc++6 (>= 11), libyaml-cpp0.7 (>= 0.7.0)
+Installed-Size: 21098
+Depends: libboost-regex1.74.0-icu72, libc6 (>= 2.34), libgcc-s1 (>= 3.5), librobotraconteurcore1 (>= 1.3.2), libstdc++6 (>= 11), libyaml-cpp0.7 (>= 0.7.0)
 Multi-Arch: same
 Homepage: https://github.com/robotraconteur/robotraconteur_companion
 Priority: optional
 Section: contrib/libs
-Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion0.4_0.4.4-1~bookworm_armhf.deb
-Size: 2501644
-SHA256: f02d59949dd590f9d402814b681d3034f1e58a72b0575610945ab93bc0e58672
-SHA1: 5f11e42c6e2f8993a1ac4bb00874475f175b6898
-MD5sum: fadf226359249db62bf0b7955b592621
+Filename: pool/main/r/robotraconteur-companion/librobotraconteur-companion0.4_0.4.4-2~bookworm_armhf.deb
+Size: 2504340
+SHA256: aff10249669e03f33ad8e039f9caa2d243134d0218201bbfaa18004b0cb16624
+SHA1: 900c6002ce393a460d9123bcec17ee1cc6a482ad
+MD5sum: f81583b8a6d5601f830671575d0267b4
 Description: Companion C++ library for Robot Raconteur
  .
  This package provides run-time library of robotraconteur-companion.

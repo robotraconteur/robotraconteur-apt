@@ -4,33 +4,33 @@ Hash: SHA512
 Origin: robotraconteur.github.io/robotraconteur-apt/raspbian
 Label: robotraconteur.github.io/robotraconteur-apt/raspbian
 Codename: trixie
-Date: Wed, 02 Dec 2026 18:49:30 UTC
+Date: Fri, 04 Dec 2026 22:43:17 UTC
 Architectures: armhf
 Components: main
 Description: Robot Raconteur project apt repository for raspbian
 MD5Sum:
- 72cea5ee42cccf19061f6f4621265036 5708 main/binary-armhf/Packages
- 0762790bb9b529790071937b0bbe36f7 1594 main/binary-armhf/Packages.gz
+ af2277209140e10ca4434ea640add5dd 5719 main/binary-armhf/Packages
+ 52a3ff2c52ea9089edbfe5b4a6e6ac15 1603 main/binary-armhf/Packages.gz
  66bdb184b7ebe1d5ad3bf521f7befe98 222 main/binary-armhf/Release
 SHA1:
- 67d9848711f9da35a9e0622ec3c888a5b08b9aa5 5708 main/binary-armhf/Packages
- cdc2aec3cbb82e23c6b1bb9a59da1a1f479d0cac 1594 main/binary-armhf/Packages.gz
+ b3630ed6e1982af90d2bb3ec053bc0f44d0d8736 5719 main/binary-armhf/Packages
+ 41199d72a3b73fcba63ac7a913d01afe2ee317fa 1603 main/binary-armhf/Packages.gz
  eeef757a7f50ec1f36061b214ad3384b67411ff4 222 main/binary-armhf/Release
 SHA256:
- 08fb5f5f0b5b21f107912de25b76e50971e11defb2639713e9e1afdd232a43c8 5708 main/binary-armhf/Packages
- de96ca14373be13f0c2e1e3391f7cda487a4bec3d002cf06964e233f004e3d05 1594 main/binary-armhf/Packages.gz
+ 29b29dc8bbec5b10a594a40bcd3373bfc5cb009ce30e3b03e531ff05cf880b04 5719 main/binary-armhf/Packages
+ 4ba001f2d8e76e3f4da19f0959a64bd0361958b123bce2cf93ec5d7e0c0b26e8 1603 main/binary-armhf/Packages.gz
  9e76cc4ccd359ff82484c2bbc606946954e16857932624d2ebed20d815673afe 222 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsQaDoACgkQC4k8f4UR
-EWDtdAv/dpdS/svORpRcOLhcqycP3SF1PloBcHdHFnHC+6g65+NHQCAEt2m8ApzS
-ctnXpj4QiPK7C9MSOJiO4kyXxLAIIThLmWJoYr9jREGeQxRafNXzJafDbtjy1JlN
-dF7Tjuq2ikPOhUesukg5aF5TMrbv+8aeiYulq3FtvjTdRiStyrN/udAIbX/pcpz5
-xsOZCWL3bj/KYzzQJj/feQ6JaC7m+86lLrzaezMh9mSb3DBzchsSjvskzIYA2mLX
-vO7kmYa0/r7fEHYj28QEetrwJSLaId5nhUYk89SP5i/+Ga2b/MnVO90Gax3x9A/k
-HmaEYs68HHgNvoQ89djZCpfP/x0Z0hTRAIXBsEhfJKXfi+4wlL4EApDfgRJYhIBL
-0vcqyrLnBtVW0ww/bq/GD7aFCQzCq2E1xbXx4MW5sAwP2X46/dfqrKQ5pBurwcuS
-XvC1R27YZPU4Yjg+L9d8rFpEnbBzIp10axRoYb6dkO4yo7qhOTr0nA7ttdEDKepm
-DOdvSV6i
-=rz6L
+iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsTQgUACgkQC4k8f4UR
+EWDO4Av9HaA+YFj1WyGNJujmwr+EdYDSIEThnrDT+vIUnOnU3nkbnx8I2XdbMSzL
+SyfFg1KdUUda/cgmmzEF1f2WFByVUrfEf/3wSFrqJZ/9in6aapt8c2SDnlNr3Ug/
+6L7Fa+Aa3vzPpsBS7OxKiS9mgnxxFnexczwmz7/47kmRJ+wzYsBVkL9SDh6iDJYH
+zh4Nfy1FcEQMB1G8F8nTPib3L8XrCl9RpfAxrIz82gT1zwhhQs3Y/9qY29zmHn4z
+r0suem2m4tGamGtBwP13dOSang1hg3ddTzC+jNTfqaTfWQx7OjHikktkA09PLNgF
+PvH1XgzZfqjjikuL3kYrtz22afPk8KiOrTxUbLGAF2x5U3iesRAVN+XL8C6XrhZy
+fTO72YrqHuEzvxwlga0aJJKHcyGjWYhIL2wecGdaYu5m7HbHJ43Kt5vUQel1LNbJ
+uvXZ4TjEaV+Jb42kgJyQQa5OLY8khQhMOVwqhzMquYbSOLVqRNFq0Nk9gqnJMIAu
+bSkF01Ym
+=vteF
 -----END PGP SIGNATURE-----
