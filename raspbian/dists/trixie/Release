@@ -1,19 +1,19 @@
 Origin: robotraconteur.github.io/robotraconteur-apt/raspbian
 Label: robotraconteur.github.io/robotraconteur-apt/raspbian
 Codename: trixie
-Date: Fri, 04 Dec 2026 22:43:17 UTC
+Date: Sun, 20 Dec 2026 22:55:03 UTC
 Architectures: armhf
 Components: main
 Description: Robot Raconteur project apt repository for raspbian
 MD5Sum:
- af2277209140e10ca4434ea640add5dd 5719 main/binary-armhf/Packages
- 52a3ff2c52ea9089edbfe5b4a6e6ac15 1603 main/binary-armhf/Packages.gz
+ 08fd20bf8637adac2f5e058adb3e195b 5719 main/binary-armhf/Packages
+ 8b75efe41616765e67b3ba0f844f106a 1606 main/binary-armhf/Packages.gz
  66bdb184b7ebe1d5ad3bf521f7befe98 222 main/binary-armhf/Release
 SHA1:
- b3630ed6e1982af90d2bb3ec053bc0f44d0d8736 5719 main/binary-armhf/Packages
- 41199d72a3b73fcba63ac7a913d01afe2ee317fa 1603 main/binary-armhf/Packages.gz
+ 52366c85b0349e9afea9295e1a0f7ad457689a67 5719 main/binary-armhf/Packages
+ 66ee786567bb9f7a1c4f8f95b93f8660f399d562 1606 main/binary-armhf/Packages.gz
  eeef757a7f50ec1f36061b214ad3384b67411ff4 222 main/binary-armhf/Release
 SHA256:
- 29b29dc8bbec5b10a594a40bcd3373bfc5cb009ce30e3b03e531ff05cf880b04 5719 main/binary-armhf/Packages
- 4ba001f2d8e76e3f4da19f0959a64bd0361958b123bce2cf93ec5d7e0c0b26e8 1603 main/binary-armhf/Packages.gz
+ 80272e18365597ba7d41548537164b3eb1482dce8c4a3a48392e886906ec6d68 5719 main/binary-armhf/Packages
+ ed40c86e2e9ef2c450e2aaa98394cde55cb287df9e4584ff1fb6251a12423653 1606 main/binary-armhf/Packages.gz
  9e76cc4ccd359ff82484c2bbc606946954e16857932624d2ebed20d815673afe 222 main/binary-armhf/Release

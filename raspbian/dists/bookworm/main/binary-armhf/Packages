@@ -55,19 +55,19 @@ Description: Companion C++ library for Robot Raconteur
 
 Package: librobotraconteur-dev
 Source: robotraconteur
-Version: 1.3.2-1~bookworm
+Version: 1.4.0-1~bookworm
 Architecture: armhf
 Maintainer: John Wason <wason@wasontech.com>
-Installed-Size: 5515
-Depends: librobotraconteurcore1 (= 1.3.2-1~bookworm), robotraconteurgen, libboost-date-time-dev, libboost-filesystem-dev, libboost-system-dev, libboost-thread-dev, libboost-regex-dev, libboost-chrono-dev, libboost-atomic-dev, libboost-random-dev, libboost-program-options-dev, libboost-dev
+Installed-Size: 5577
+Depends: librobotraconteurcore1 (= 1.4.0-1~bookworm), robotraconteurgen, libboost-date-time-dev, libboost-filesystem-dev, libboost-system-dev, libboost-thread-dev, libboost-regex-dev, libboost-chrono-dev, libboost-atomic-dev, libboost-random-dev, libboost-program-options-dev, libboost-dev
 Homepage: https://github.com/robotraconteur/robotraconteur
 Priority: optional
 Section: libdevel
-Filename: pool/main/r/robotraconteur/librobotraconteur-dev_1.3.2-1~bookworm_armhf.deb
-Size: 2932996
-SHA256: a66786c0c7cca2d320a34cb1ba45becc7385f20cc807ccf690b83692cf1c17c5
-SHA1: 1eede4fbf4f2ffa2a5aecac8070855f426944cc0
-MD5sum: 599340d77ec8c556ee83c62ccd215823
+Filename: pool/main/r/robotraconteur/librobotraconteur-dev_1.4.0-1~bookworm_armhf.deb
+Size: 2944516
+SHA256: 16f25720153aaf96248a183df7c3c14f077ba0d6f327f8f92b47cc407e6c3078
+SHA1: d9150ab7e7608f94d3944e6b54893037e811c082
+MD5sum: 11ca59e782f33cab15ce0e0b3279b058
 Description: Robot Raconteur development files
  Robot Raconteur is a communication framework for
  Robotics and Automation. This package provides the
@@ -93,20 +93,20 @@ Description: Robot Raconteur native library for use
 
 Package: librobotraconteurcore1
 Source: robotraconteur
-Version: 1.3.2-1~bookworm
+Version: 1.4.0-1~bookworm
 Architecture: armhf
 Maintainer: John Wason <wason@wasontech.com>
-Installed-Size: 10720
+Installed-Size: 11620
 Depends: libatomic1 (>= 4.8), libboost-chrono1.74.0 (>= 1.74.0+ds1), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-random1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.5), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libbluetooth3, libdbus-1-3, libusb-1.0-0
 Multi-Arch: same
 Homepage: https://github.com/robotraconteur/robotraconteur
 Priority: optional
 Section: libs
-Filename: pool/main/r/robotraconteur/librobotraconteurcore1_1.3.2-1~bookworm_armhf.deb
-Size: 2055200
-SHA256: e709bcbdcee26f71aafa2e5913fe65f199d699b82bb1c76151020b4a287b4aac
-SHA1: ef4e560b9591b7b1925f388ddd326784818f3165
-MD5sum: 3c84110ed903c399908e98cd0e21a971
+Filename: pool/main/r/robotraconteur/librobotraconteurcore1_1.4.0-1~bookworm_armhf.deb
+Size: 2262072
+SHA256: a3acf54adc68dba8cf921e89917955aeb36def8e56586e29c835f55d6234c8ae
+SHA1: aa1047f331ecc9ca5b0bbfa9c6877751b6bb91bd
+MD5sum: af9cbc39cd6c077a1afb0ce8f03603f3
 Description: Robot Raconteur core runtime library
  Robot Raconteur is a communication framework for
  Robotics and Automation. This package provides the
@@ -114,19 +114,19 @@ Description: Robot Raconteur core runtime library
 
 Package: python3-robotraconteur
 Source: robotraconteur
-Version: 1.3.2-1~bookworm
+Version: 1.4.0-1~bookworm
 Architecture: armhf
 Maintainer: John Wason <wason@wasontech.com>
-Installed-Size: 8616
-Depends: libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.5), librobotraconteurcore1 (>= 1.3.2), libstdc++6 (>= 11), libbluetooth3, libdbus-1-3, libusb-1.0-0, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any
+Installed-Size: 8902
+Depends: libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.5), librobotraconteurcore1 (>= 1.4.0), libstdc++6 (>= 11), libbluetooth3, libdbus-1-3, libusb-1.0-0, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any
 Homepage: https://github.com/robotraconteur/robotraconteur
 Priority: optional
 Section: python
-Filename: pool/main/r/robotraconteur/python3-robotraconteur_1.3.2-1~bookworm_armhf.deb
-Size: 1312392
-SHA256: 541daa3d7a206ed5a5eb5dc919575b5cf2d3a5bfbba5e9f51ca58c247e7015af
-SHA1: d6bb2b2524a0daf6bc009d4e46837ef44894e2c6
-MD5sum: dab2d1a0e6e76fcd12f610b86cc921c3
+Filename: pool/main/r/robotraconteur/python3-robotraconteur_1.4.0-1~bookworm_armhf.deb
+Size: 1351216
+SHA256: 1990033be860462eef6f796be1ea67273956b5e62c314c87c766880adabfe4b0
+SHA1: cefcbe844fe3a95fb9156e844723c8f94017391c
+MD5sum: 0db0e6c53e50b85f9e6e66cc72c36116
 Description: Python module for Robot Raconteur
  Robot Raconteur is a communication framework for
  Robotics and Automation. This package provides the Robot
@@ -134,19 +134,19 @@ Description: Python module for Robot Raconteur
 
 Package: robotraconteurgen
 Source: robotraconteur
-Version: 1.3.2-1~bookworm
+Version: 1.4.0-1~bookworm
 Architecture: armhf
 Maintainer: John Wason <wason@wasontech.com>
 Installed-Size: 996
-Depends: librobotraconteurcore1 (>= 1.3.2), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 11)
+Depends: librobotraconteurcore1 (>= 1.4.0), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 11)
 Homepage: https://github.com/robotraconteur/robotraconteur
 Priority: optional
 Section: devel
-Filename: pool/main/r/robotraconteur/robotraconteurgen_1.3.2-1~bookworm_armhf.deb
-Size: 295152
-SHA256: 5cb71392445df6d8a48f7a5fe724775a44e67ec86ef6838a325adbfd0c3f13f8
-SHA1: 1878f6814c1b354cc75e7559901bf829f763a983
-MD5sum: 215e7ade5212eec7925df4e561822d17
+Filename: pool/main/r/robotraconteur/robotraconteurgen_1.4.0-1~bookworm_armhf.deb
+Size: 296456
+SHA256: 08ee35ae8903038692ee88b768e582c6b2d1be2b83a65fe66e7b9ddd2d7b4a9d
+SHA1: 5014ed46a564a380b4fe489ee6f6ad3c277a311e
+MD5sum: 7411b48c0e3eea6e26bb549b6f595f24
 Description: Robot Raconteur code generator
  Robot Raconteur is a communication framework for
  Robotics and Automation. This package provides the
