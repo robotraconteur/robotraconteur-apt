@@ -4,51 +4,51 @@ Hash: SHA512
 Origin: robotraconteur.github.io/robotraconteur-apt/debian
 Label: robotraconteur.github.io/robotraconteur-apt/debian
 Codename: trixie
-Date: Fri, 04 Dec 2026 22:43:12 UTC
+Date: Sun, 20 Dec 2026 22:54:50 UTC
 Architectures: amd64 armhf arm64
 Components: main
 Description: Robot Raconteur project apt repository
 MD5Sum:
- 41b43b23d2fb3bb1452b74c9415c2e2a 6515 main/binary-amd64/Packages
- 585e52960aecc8a694bebefbb1dbc9ec 1759 main/binary-amd64/Packages.gz
+ 27cdfa585c43a1c9f539e1d887ab38fd 6516 main/binary-amd64/Packages
+ ff16af0d2d195c16eb2a67e8e3c5bcb8 1760 main/binary-amd64/Packages.gz
  ceec93e29a34f15094093046044ce4ee 205 main/binary-amd64/Release
- 36c925483c4fd6fac579176d88da3030 6514 main/binary-armhf/Packages
- 9ba999067031d36d3877ce517daa6599 1756 main/binary-armhf/Packages.gz
+ 1a0765233737b683dde9ba3ff8ca5012 6514 main/binary-armhf/Packages
+ 2ed9d40dfc36a496399707787cc30505 1758 main/binary-armhf/Packages.gz
  a61a96b80b61986d1ead53cfb59bc19b 205 main/binary-armhf/Release
- ae503cf52a4eaf08462c71680df78524 6515 main/binary-arm64/Packages
- b0b4eb410ad3e37d6c2b48ac1a449920 1753 main/binary-arm64/Packages.gz
+ 12e9f13af154dd42a5fad9e2cf8d6415 6516 main/binary-arm64/Packages
+ fce91a56a0c0b75b094e32b0d631051a 1757 main/binary-arm64/Packages.gz
  a2f3d86ae180f4e96ee2c257c422ba4d 205 main/binary-arm64/Release
 SHA1:
- 9ca9b13c7c9435394341a1d8842ad91a947e71e6 6515 main/binary-amd64/Packages
- 37823f0265402e65cc426f6483eda02fd706ed4e 1759 main/binary-amd64/Packages.gz
+ 1740be7918ebd167df84f7d8637c7bc62dd295c1 6516 main/binary-amd64/Packages
+ 51decaba30d841b6b61204886ef449ecab922183 1760 main/binary-amd64/Packages.gz
  1681481a45d28945db663f81882aadd907f8dd20 205 main/binary-amd64/Release
- 4857884c496e6caa3de5ba60c44f7fc99f832073 6514 main/binary-armhf/Packages
- ed9dd5c7a33a8504ad07edb9b977592d0fbdba8d 1756 main/binary-armhf/Packages.gz
+ 67c7fbca409c25d53c3cbd013aaf0c05a4d30d87 6514 main/binary-armhf/Packages
+ 6829b8d2e05cc2f5e1be4b5847b4343524a61c3e 1758 main/binary-armhf/Packages.gz
  7fc738b6392d3e5350c2113a73f969f3c0aae495 205 main/binary-armhf/Release
- 0196c3b9e99e9f1b56fef92b481037485cedd537 6515 main/binary-arm64/Packages
- 026c9728284c5856ed18caba35304b761a8e6e27 1753 main/binary-arm64/Packages.gz
+ 4ce7b15f87f735ee22a4385b8591c535f71a848d 6516 main/binary-arm64/Packages
+ f96038419d1827b794fca928b7c3cf5a70549b09 1757 main/binary-arm64/Packages.gz
  df6b53b24221c3416cdc7ee5bb96f55d8892e7f2 205 main/binary-arm64/Release
 SHA256:
- c3e5593600020448207b51b8d590db4fc3461f8fbf6abce326226b46430b6b37 6515 main/binary-amd64/Packages
- 1052e40a72d207ef9e08d650f86c9179e3a3c3e10c57e340677679185d3470c2 1759 main/binary-amd64/Packages.gz
+ 51266f6edbc9c4df08e2d00987bb835f5ac6cfb08db884040ad05cec6200c0cf 6516 main/binary-amd64/Packages
+ 8e0fdc3c32f4f3587a0bd4770a79b270f65141529aac7cb6e3020b7da1d13e8b 1760 main/binary-amd64/Packages.gz
  a4286d9ea62e6d8a3ec8827d7c37812f8ff78ded1b20fb3835bdffba7a6ccd19 205 main/binary-amd64/Release
- 27aaa049ada43ae1777678c9a23a7ae0e0256879c1ad6dccacdb703edd63014e 6514 main/binary-armhf/Packages
- 07f646185231eb5558f6f253a687c6716b2e4e2179741943bc68b14b43dc8f48 1756 main/binary-armhf/Packages.gz
+ a505ac364f242cc747a8735cfc77c1c09930b67666b552d3a7bc09cb889c1836 6514 main/binary-armhf/Packages
+ 73af55f1a2666e3350ffdefe905e47800eab0024ebff0756dac76df6bb3775e2 1758 main/binary-armhf/Packages.gz
  df4a5e07adb2227b7b9e2dc550d2970513208abf8a171db5c1ec600134a25e44 205 main/binary-armhf/Release
- 99b428bb9e73fda3213cf02607621ab22f1eb8da43e9c1b1ed549a110b19df61 6515 main/binary-arm64/Packages
- 4f796962b3651907c4f7242885bd4f6ce95c0b076c99a1d38006c8043340ece7 1753 main/binary-arm64/Packages.gz
+ 871995a35990f12f174aef23de6a20ff3e74245aee4d0c93240cd31738010bc5 6516 main/binary-arm64/Packages
+ 12e051b970e330d2a17c429ea9af17b06c15d5f91ded3763eaee309a5450277a 1757 main/binary-arm64/Packages.gz
  78e9cba17d23579cd3082dec74fb900e7d0409fc29253521a69cb0320627cfe1 205 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsTQgAACgkQC4k8f4UR
-EWChOQv+KExEOVar4z/4xhXQiXZAvxAfahR/jwFKu5QrAXC9xjujnyzZjdh+3MWP
-JLvQSueR6RG4M0ZPU9Gto2NTJXWg3UGrUcG37f0POmY4lvu4DKRQGWDd1vhNsq8U
-f3WzW3DEG3MumULqSXICIdfVKQzyv7C5VM0vOnFe4ofJhrPexbYfYm/KhvJMKfL6
-YZOLcfJdBSbakzn4vWnWTpgs0TXcSQCVr7k4A4adVd5P3Pj2BXfgHnJ4MS2g6sbD
-IGU+PFUbfzTu4V9ya8t3MvuPsS79gnB2OraevhkX0/pq94YkHNrdBYj/DzKzz9b3
-qgD/LHoVBoYjfq7wA4zfgMV0zngxgyv0VITd5nJ9Eb7vW+T21VkGMvusE0X4NusA
-q5fl8CXz6nN9Yz9S6bjMNA+IylfE5nSQhbFFNC+yD3JnJC6W8t3+2YNuH1H9R4jM
-cnNM70UPmAKKl0yCB4HMFGI4uROs9F0K+M+R0dFDZDm2h3oMVhrsKOdVjXNllYYj
-gIRpYft2
-=bsEW
+iQGzBAEBCgAdFiEEQQurqrIVQVKz79XSC4k8f4UREWAFAmsoXLsACgkQC4k8f4UR
+EWBQZwv/QhPbUn8QmJleF0GWUt0Uran1lq8qz2Cu5Dx+VPcpIaoASDQ71aZEqj1Y
++UUElIGrDDSD++MeHn0KaXjN9iPA62x5SlcCmvfGlcmDuSO+VYfyaRwZ9WBgLAXs
+FiZFeKI13fZbEdNb6Atu1XWC2fIAdgf5gOU73CHO54FYkrRBLVhUExiKt+ohbQl3
+IjYX8XGmy1hifd97hTGECciQDw3eiordZmOaC6T+kJBJRJGugFMHgYfVF4svGgU4
+kqTQIZADBpZPpVypuVUDMICqpNl6EmGcRbSfLDKvBwWtL0V6cX45UeKQ+M9SAYNK
+vScM0Qp5jagxZAtGqZwOA5eXCcPCR54qQPoYKeYUJbTKUclOlfuzmL0rwHo0pA+v
+nPZcxlcjjLXQCSwrBrGlVUpbF4/aJt10AbuMRD5sRVsDFxhRkOUjEpd7252QVbRy
+GJJgKS6lyLLB/QxhQUEBDCPdWf0zK8BZivbNooj054SVzUzSwpflbKgzffFA0bNn
+3+9chVBs
+=yrUC
 -----END PGP SIGNATURE-----
